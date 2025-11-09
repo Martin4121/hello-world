@@ -1,5 +1,2 @@
-# hello-world
-Testing repository to learn GitHub.
-
-## hello-world
-This will be my first commit to learn GitHub repository.
+# Hello world!
+This will be my first file on GitHub.
